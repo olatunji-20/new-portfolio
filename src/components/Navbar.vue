@@ -9,7 +9,7 @@
                                                 <img src="/sheriff-logo.svg" alt="Sheriff-Logo"
                                                         class="w-10 h-10 md:w-20 md:h-20">
                                                 <h1
-                                                        class="text-lg md:text-xl font-semibold text-primary -ml-2 md:-ml-3">
+                                                        class="text-md md:text-xl font-semibold text-primary -ml-2 md:-ml-3">
                                                         Sheriff
                                                         Falana
                                                 </h1>
