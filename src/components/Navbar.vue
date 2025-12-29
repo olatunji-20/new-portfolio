@@ -86,7 +86,7 @@
                                                 Contact
                                         </button>
                                 </router-link>
-                                <button @click="downloadResume; closeMobileMenu();"
+                                <button @click="downloadResume(); closeMobileMenu();"
                                         class="w-full bg-primary text-white font-bold rounded-lg border border-primary px-4 py-2 transition-all duration-300 cursor-pointer hover:bg-primary/90 hover:shadow-md mt-2">
                                         Download Resume
                                 </button>
