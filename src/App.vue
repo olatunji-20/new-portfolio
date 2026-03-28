@@ -4,7 +4,7 @@ import { RouterView } from 'vue-router'
 </script>
 
 <template>
-  <div class="bg-gray-50 min-h-screen">
+  <div class="app-root bg-gray-50 min-h-screen">
     <RouterView />
     <!-- <Footer /> -->
   </div>
@@ -22,5 +22,11 @@ html {
 body {
   margin: 0px !important;
   padding: 0px !important;
+}
+</style>
+
+<style>
+.app-root {
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
 }
 </style>
