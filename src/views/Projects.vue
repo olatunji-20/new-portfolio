@@ -49,6 +49,41 @@
                     </div>
                 </div>
 
+                <!-- SYNC WEB Project -->
+                <div
+                    class="bg-gray-50 rounded-lg overflow-hidden border border-gray-200 hover:border-primary transition-all duration-300 hover:shadow-lg hover:shadow-primary/20 group">
+                    <div>
+                        <a href="https://sync-web-ebon.vercel.app/" target="_blank" rel="noopener noreferrer"
+                            class="h-48 bg-white flex items-center justify-center overflow-hidden">
+                            <div
+                                class="w-full h-full bg-linear-to-br from-primary/20 to-primary/10 flex items-center justify-center">
+                                <img src="/project-images/sync-web.png" alt="Sync Web"
+                                    class="object-cover w-full h-full hover:scale-105 transition-all duration-300">
+                            </div>
+                        </a>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">SYNC WEB</h3>
+                        <p class="text-gray-600 mb-4 text-sm">A modern web application built for smooth real-time
+                            collaboration and a clean user experience, with responsive layouts and intuitive workflows.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-primary/20 text-primary text-xs rounded">Vue.js</span>
+                            <span class="px-2 py-1 bg-primary/20 text-primary text-xs rounded">Composition API</span>
+                            <span class="px-2 py-1 bg-primary/20 text-primary text-xs rounded">Vue Router</span>
+                        </div>
+                        <a href="https://sync-web-ebon.vercel.app/" target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center gap-2 text-primary hover:text-primary/80 transition-colors text-sm font-medium">
+                            View Project
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14">
+                                </path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
                 <!-- CONTROL SHIELD Project -->
                 <div
                     class="bg-gray-50 rounded-lg overflow-hidden border border-gray-200 hover:border-primary transition-all duration-300 hover:shadow-lg hover:shadow-primary/20 group">
