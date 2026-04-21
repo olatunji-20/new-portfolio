@@ -37,7 +37,7 @@
                                 Intelligence</span>
                             <span class="px-2 py-1 bg-primary/20 text-primary text-xs rounded">Figma</span>
                         </div>
-                        <a href="https://github.com/Pluhg-LLC/tipsy-web" target="_blank" rel="noopener noreferrer"
+                        <button type="button" @click="showPrivateRepoToast('tipsy')"
                             class="inline-flex items-center gap-2 text-primary hover:text-primary/80 transition-colors text-sm font-medium">
                             View Repo
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -45,7 +45,57 @@
                                     d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14">
                                 </path>
                             </svg>
+                        </button>
+                        <div v-if="privateRepoToast.tipsy"
+                            class="mt-3 flex items-start gap-2 rounded-md border border-amber-200 bg-amber-50 px-3 py-2 text-xs text-amber-800 shadow-xs transition-all duration-300"
+                            role="status" aria-live="polite">
+                            <span class="mt-0.5 inline-block h-2 w-2 shrink-0 rounded-full bg-amber-500"></span>
+                            <p>the github repository for this project is private</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EKOZ Project -->
+                <div
+                    class="bg-gray-50 rounded-lg overflow-hidden border border-gray-200 hover:border-primary transition-all duration-300 hover:shadow-lg hover:shadow-primary/20 group">
+                    <div>
+                        <a href="https://myekoz.com" target="_blank" rel="noopener noreferrer"
+                            class="h-48 bg-white flex items-center justify-center overflow-hidden">
+                            <div
+                                class="w-full h-full bg-linear-to-br from-primary/20 to-primary/10 flex items-center justify-center">
+                                <img src="/project-images/ekoz.png" alt="EKOZ"
+                                    class="object-cover w-full h-full hover:scale-105 transition-all duration-300">
+                            </div>
                         </a>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">EKOZ</h3>
+                        <p class="text-gray-600 mb-4 text-sm">
+                            A modern business website focused on clean presentation, responsive design, and a smooth
+                            browsing experience for users.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-primary/20 text-primary text-xs rounded">Vue.js</span>
+                            <span class="px-2 py-1 bg-primary/20 text-primary text-xs rounded">Responsive Design</span>
+                            <span class="px-2 py-1 bg-primary/20 text-primary text-xs rounded">Composition API</span>
+                            <span class="px-2 py-1 bg-primary/20 text-primary text-xs rounded">Artificial
+                                Intelligence</span>
+                        </div>
+                        <button type="button" @click="showPrivateRepoToast('ekoz')"
+                            class="inline-flex items-center gap-2 text-primary hover:text-primary/80 transition-colors text-sm font-medium">
+                            View Repo
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14">
+                                </path>
+                            </svg>
+                        </button>
+                        <div v-if="privateRepoToast.ekoz"
+                            class="mt-3 flex items-start gap-2 rounded-md border border-amber-200 bg-amber-50 px-3 py-2 text-xs text-amber-800 shadow-xs transition-all duration-300"
+                            role="status" aria-live="polite">
+                            <span class="mt-0.5 inline-block h-2 w-2 shrink-0 rounded-full bg-amber-500"></span>
+                            <p>the github repository for this project is private</p>
+                        </div>
                     </div>
                 </div>
 
@@ -72,9 +122,9 @@
                             <span class="px-2 py-1 bg-primary/20 text-primary text-xs rounded">Composition API</span>
                             <span class="px-2 py-1 bg-primary/20 text-primary text-xs rounded">Vue Router</span>
                         </div>
-                        <a href="https://sync-web-ebon.vercel.app/" target="_blank" rel="noopener noreferrer"
+                        <a href="https://github.com/olatunji-20/sync-web.git" target="_blank" rel="noopener noreferrer"
                             class="inline-flex items-center gap-2 text-primary hover:text-primary/80 transition-colors text-sm font-medium">
-                            View Project
+                            View Repo
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14">
@@ -383,6 +433,26 @@
 </template>
 
 <script setup>
+import { reactive } from 'vue';
 import Navbar from '@/components/Navbar.vue';
 import Footer from '@/components/Footer.vue';
+
+const privateRepoToast = reactive({
+    tipsy: false,
+    ekoz: false
+});
+
+const privateRepoTimeouts = {};
+
+function showPrivateRepoToast(project) {
+    privateRepoToast[project] = true;
+
+    if (privateRepoTimeouts[project]) {
+        clearTimeout(privateRepoTimeouts[project]);
+    }
+
+    privateRepoTimeouts[project] = setTimeout(() => {
+        privateRepoToast[project] = false;
+    }, 2500);
+}
 </script>
