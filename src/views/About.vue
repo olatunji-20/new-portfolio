@@ -6,7 +6,7 @@
             <div class="text-center mb-16">
                 <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">About Me</h1>
                 <p class="text-lg text-gray-600 max-w-2xl mx-auto">
-                    Get to know more about my background, passion, and what drives me as a developer
+                    Vue.js and Nuxt.js frontend developer with 4+ years building responsive, production-ready web applications.
                 </p>
             </div>
 
@@ -27,17 +27,22 @@
                         <h2 class="text-2xl font-semibold text-gray-800 mb-4">Who I Am</h2>
                         <div class="space-y-4 text-gray-600 leading-relaxed">
                             <p>
-                                Sheriff is a graduate of Pure and Applied Mathematics from the Prestigious Federal
-                                University of Agriculture, Abeokuta (FUNAAB).
+                                I’m a Vue.js and Nuxt.js frontend developer with over four years of experience turning
+                                Figma designs into pixel-perfect, responsive interfaces. I build production-ready
+                                applications with Vue.js, Nuxt.js, Pinia, and Tailwind CSS, and I integrate REST APIs
+                                into reusable components.
                             </p>
                             <p>
-                                I am a forward-thinking individual with great passion for learning outside the box,
-                                picking up new knowledge, innovating stuffs and exchanging ideas with smart and
-                                ambitious individuals.
+                                I currently build the frontends for TipsyAI and EKOZ, and I also
+                                take freelance and contract work across e-commerce, logistics, fintech, and other
+                                client platforms. I work with designers, backend and AI engineers, and QA to ship
+                                features and keep the interface consistent.
                             </p>
                             <p>
-                                In summary, I say I'm a hardworking and industrious individual with a practical vision
-                                of success looking to build my brand and grow my career as a freelance Vue.js Developer.
+                                I hold a B.Sc. in Mathematics from the Federal University of Agriculture, Abeokuta
+                                (FUNAAB), and I completed NYSC in July 2022. I have working knowledge of Node.js,
+                                Express.js, and MongoDB, and I use Cursor to plan and implement features while keeping
+                                the code clean and maintainable.
                             </p>
                         </div>
                     </div>
@@ -49,17 +54,20 @@
                 <h2 class="text-3xl font-semibold text-gray-800 mb-8 text-center">What I Do</h2>
                 <div class="space-y-6 text-gray-600 leading-relaxed max-w-4xl mx-auto">
                     <p class="text-lg">
-                        Ever since I wrote my first "Hello World" in those HTML tags, my aim has been to make sure I
-                        develop as much as possible fully-functional and visually-appealing web applications.
+                        I turn Figma designs into pixel-perfect, responsive interfaces and build the features that sit
+                        on them: chat and recommendation flows, search and filters, authentication, dashboards, and
+                        file uploads.
                     </p>
                     <p>
-                        So far, it's been possible through the use of CSS frameworks (Tailwind CSS) and other JavaScript
-                        frontend frameworks (Vue.js) so as to beautify and add functionality to the webpages.
+                        On TipsyAI I built the Learn and Blog sections, including a video library with watch history
+                        and admin uploads, plus a blog with search, a custom rich-text editor, and a draft-to-publish
+                        review queue. On EKOZ I delivered chat and file-upload interfaces across multiple pages.
                     </p>
                     <p>
-                        Well-structured Databases have also been built for storing website's data using MongoDB and
-                        PostgreSQL on the server-side applications with the help of the Express.js framework on the
-                        Node.js platform.
+                        I integrate REST APIs into reusable components and handle loading, error, and empty states,
+                        using Pinia for sessions, chat history, and filters. I also partner with designers to shape
+                        pages that have no mockup yet, and I take client applications from the first mockup through
+                        to deployment.
                     </p>
                 </div>
             </div>
